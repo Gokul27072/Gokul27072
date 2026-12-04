@@ -1,83 +1,84 @@
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:512BD4,100:1e1e2e&height=200&section=header&text=Gokulakrishnan%20P&fontSize=44&fontColor=ffffff&fontAlignY=38&animation=fadeIn&desc=.NET%20Full%20Stack%20Developer&descSize=18&descAlignY=60" width="100%" />
+<h1 align="center">Gokulakrishnan P</h1>
+<p align="center"><code>.NET Full Stack Developer</code></p>
 
 <p align="center">
-  <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&pause=1200&color=512BD4&center=true&vCenter=true&width=520&lines=C%23+%7C+ASP.NET+%7C+SQL+Server;I+build+web+apps+end+to+end;Open+to+entry-level+.NET+roles" alt="Typing SVG" />
-  </a>
+  <img src="https://img.shields.io/badge/C%23-512BD4?style=for-the-badge&logo=csharp&logoColor=white" />
+  <img src="https://img.shields.io/badge/.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=white" />
+  <img src="https://img.shields.io/badge/SQL_Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white" />
+  <img src="https://img.shields.io/badge/Open_to_work-2ea44f?style=for-the-badge" />
 </p>
 
----
+```console
+PS C:\Users\Gokul> dotnet run --project Gokulakrishnan
 
-### 👨‍💻 About me
+Building...
+Build succeeded. 0 Warning(s), 0 Error(s)
 
-```csharp
-public class Developer
-{
-    public string Name       { get; } = "Gokulakrishnan P";
-    public string Role       { get; } = ".NET Full Stack Developer";
-    public string Location   { get; } = "Tamil Nadu, India";
-    public string Education  { get; } = "B.Tech IT, Muthayammal Engineering College (2022-2026)";
-    public string Experience { get; } = "Web Development Intern, OdugaaTech (Jan-Apr 2026)";
+  Name        : Gokulakrishnan P
+  Role        : .NET Full Stack Developer
+  Education   : B.Tech IT, Muthayammal Engineering College (2022-2026)
+  Experience  : Web Development Intern, OdugaaTech (Jan-Apr 2026)
+  Location    : Tamil Nadu, India
+  Status      : Open to entry-level .NET developer roles
 
-    public string[] Stack { get; } =
-    {
-        "C#", "ASP.NET", "ADO.NET", "SQL Server",
-        "HTML", "CSS", "JavaScript", "jQuery", "AJAX", "Bootstrap"
-    };
-
-    public string Status() => "Open to entry-level .NET developer roles";
-}
+Press any key to continue . . .
 ```
 
----
+## 📂 Solution Explorer
 
-### 🛠️ Tech stack
+```text
+Solution 'Gokulakrishnan' (4 projects)
+│
+├── 📁 Backend
+│   ├── C#
+│   ├── ASP.NET
+│   ├── ADO.NET
+│   └── Web Forms
+│
+├── 📁 Frontend
+│   ├── HTML
+│   ├── CSS
+│   ├── JavaScript
+│   ├── jQuery / AJAX
+│   └── Bootstrap
+│
+├── 📁 Database
+│   └── SQL Server
+│
+└── 📁 Tools
+    ├── Git / GitHub
+    ├── Visual Studio
+    └── VS Code
+```
 
 <p>
-  <img src="https://skillicons.dev/icons?i=cs,dotnet,visualstudio,html,css,bootstrap,js,jquery,git,github,vscode,postman" />
-  <img src="https://img.shields.io/badge/SQL_Server-CC2927?style=flat-square&logo=microsoftsqlserver&logoColor=white" height="48" />
+  <img src="https://skillicons.dev/icons?i=cs,dotnet,visualstudio,html,css,bootstrap,js,jquery,git,github,vscode" />
 </p>
 
----
+## 🚀 Projects
 
-### 🚀 Projects
+| # | Project | Description | Stack |
+|---|---------|-------------|-------|
+| 01 | [Food Recipe Finder](https://github.com/Gokul27072/REPO-NAME) | Recipe discovery web app | WRITE-STACK-HERE |
+| 02 | [CookSphere](https://github.com/Gokul27072/REPO-NAME) | Recipe web application | WRITE-STACK-HERE |
+| 03 | [Tic Tac Toe](https://github.com/Gokul27072/REPO-NAME) | Two-player browser game | HTML, CSS, JavaScript |
 
-<table>
-  <tr>
-    <td width="33%" valign="top">
-      <h4>🍲 <a href="https://github.com/Gokul27072/REPO-NAME">Food Recipe Finder</a></h4>
-      <p>Recipe discovery web app.</p>
-      <sub>WRITE-STACK-HERE</sub>
-    </td>
-    <td width="33%" valign="top">
-      <h4>🌐 <a href="https://github.com/Gokul27072/REPO-NAME">CookSphere</a></h4>
-      <p>Recipe web application.</p>
-      <sub>WRITE-STACK-HERE</sub>
-    </td>
-    <td width="33%" valign="top">
-      <h4>🎮 <a href="https://github.com/Gokul27072/REPO-NAME">Tic Tac Toe</a></h4>
-      <p>Two-player browser game.</p>
-      <sub>HTML · CSS · JavaScript</sub>
-    </td>
-  </tr>
-</table>
+## 🔨 Currently building
 
----
+```diff
++ Learning ASP.NET Core and Web API
++ Building more full stack projects with C# and SQL Server
+- Not looking for tutorials anymore, building real things instead
+```
 
-### 📈 Contribution activity
+## 📬 Contact
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Gokul27072&theme=react-dark&hide_border=true&bg_color=0d1117&color=512BD4&line=512BD4&point=ffffff" width="100%" />
-
----
-
-<details>
-<summary><b>📬 Contact</b></summary>
-<br>
-
-- LinkedIn: [gokulakrishnan-p](https://www.linkedin.com/in/gokulakrishnan-p-0a9595269)
-- GitHub: [Gokul27072](https://github.com/Gokul27072)
-- Email: your-email@example.com
-
-</details>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1e1e2e,100:512BD4&height=100&section=footer" width="100%" />
+<a href="https://www.linkedin.com/in/gokulakrishnan-p-0a9595269">
+  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+</a>
+<a href="https://github.com/Gokul27072">
+  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+</a>
+<a href="mailto:your-email@example.com">
+  <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
+</a>
