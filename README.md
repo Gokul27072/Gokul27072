@@ -1,7 +1,6 @@
-
 <h1 align="center">Hi 👋, I'm Gokulakrishnan P</h1>
 
-<h3 align="center">⚡ Aspiring Full Stack .NET Developer</h3>
+<h3 align="center">⚡ .NET Full Stack Developer</h3>
 
 <p align="center">
   <img src="https://img.shields.io/badge/C%23-Developer-512BD4?style=for-the-badge&logo=csharp&logoColor=white" />
@@ -13,38 +12,39 @@
 
 ### 👨‍💻 About Me
 
-- 🎓 B.Tech Information Technology Graduate
-- 💻 Interested in Full Stack .NET Development
-- 🚀 Building database-driven web applications
-- 🌱 Continuously learning and improving development skills
-- 🎯 Looking for an entry-level Software Developer opportunity
+- 🎓 B.Tech Information Technology (2022 - 2026), Muthayammal Engineering College
+- 💼 Web Development Intern at OdugaaTech (Jan - Apr 2026)
+- 💻 Building full stack web applications with .NET
+- 📍 Tamil Nadu, India
+- 🎯 Looking for an entry-level .NET Developer role
 
 ---
 
 ### 🛠️ Tech Stack
 
-**⚙️ Backend Development**
+**⚙️ Backend**
 
 <p>
-  <img src="https://skillicons.dev/icons?i=cs,dotnet" />
+  <img src="https://skillicons.dev/icons?i=cs,dotnet,visualstudio" />
 </p>
 
-**🎨 Frontend Development**
+**🎨 Frontend**
 
 <p>
   <img src="https://skillicons.dev/icons?i=html,css,bootstrap,js,jquery" />
 </p>
 
-**🗄️ Database & Tools**
+**🗄️ Database**
 
 <p>
-  <img src="https://skillicons.dev/icons?i=mysql,visualstudio,git,github" />
+  <img src="https://img.shields.io/badge/SQL_Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white" />
 </p>
 
-- Microsoft SQL Server
-- ADO.NET
-- ASP.NET Web Forms
-- AJAX
+**🧰 Tools**
+
+<p>
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,postman" />
+</p>
 
 ---
 
@@ -52,10 +52,9 @@
 
 | Project | Description |
 |---|---|
-| 🎓 Student CRUD | ASP.NET Web Forms, jQuery AJAX, C#, ADO.NET & SQL Server |
-| 🍲 Food Recipe Finder | Recipe discovery web application |
-| 🎮 Tic Tac Toe | Interactive game |
-| 🌐 CookSphere | Web application project |
+| 🍲 [Food Recipe Finder](https://github.com/Gokul27072/REPO-NAME) | Recipe discovery web application |
+| 🌐 [CookSphere](https://github.com/Gokul27072/REPO-NAME) | Recipe web application |
+| 🎮 [Tic Tac Toe](https://github.com/Gokul27072/REPO-NAME) | Interactive browser game |
 
 ---
 
@@ -74,14 +73,10 @@
 ### 🤝 Connect With Me
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/gokulakrishnan-pm">
+  <a href="https://www.linkedin.com/in/gokulakrishnan-p-0a9595269">
     <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
   </a>
   <a href="https://github.com/Gokul27072">
     <img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" />
   </a>
-</p>
-
-<p align="center">
-  ⭐ <b>Building. Learning. Improving.</b> ⭐
 </p>
