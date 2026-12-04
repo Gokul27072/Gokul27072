@@ -1,119 +1,128 @@
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:512BD4,100:0d1117&height=180&section=header&text=Gokulakrishnan%20P&fontSize=42&fontColor=ffffff&fontAlignY=40&desc=.NET%20Full%20Stack%20Developer&descSize=17&descAlignY=62" width="100%" />
+<div align="center">
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=17&pause=1300&color=A78BFA&center=true&vCenter=true&width=560&lines=var+dev+%3D+new+DotNetDeveloper()%3B;dev.Build(%22web+apps%22)%3B;dev.OpenToWork+%3D+true%3B" alt="typing" />
-</p>
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:512BD4,100:2d1b69&height=160&section=header&text=Gokulakrishnan%20P&fontSize=40&fontColor=ffffff&fontAlignY=45&desc=.NET%20Full%20Stack%20Developer&descSize=18&descAlignY=70" width="100%" />
 
-<p align="center">
-  <img src="https://img.shields.io/badge/C%23-512BD4?style=for-the-badge&logo=csharp&logoColor=white" />
-  <img src="https://img.shields.io/badge/.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=white" />
-  <img src="https://img.shields.io/badge/SQL_Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white" />
-  <img src="https://img.shields.io/badge/Open_to_work-2ea44f?style=for-the-badge" />
-</p>
+<img src="https://img.shields.io/badge/C%23-512BD4?style=for-the-badge&logo=csharp&logoColor=white" />
+<img src="https://img.shields.io/badge/.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=white" />
+<img src="https://img.shields.io/badge/SQL_Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white" />
+<img src="https://img.shields.io/badge/Open_to_work-2ea44f?style=for-the-badge" />
 
----
+</div>
 
-## ▶ Program.cs
+<br>
 
-```console
-PS C:\Dev\Gokulakrishnan> dotnet build
-  Determining projects to restore...
-  Restored Gokulakrishnan.csproj
-  Gokulakrishnan -> bin\Release\net8.0\Gokulakrishnan.dll
+## 👤 About
 
-Build succeeded.
-    0 Warning(s)
-    0 Error(s)
+I'm a .NET full stack developer from Tamil Nadu. I build web applications end to end: the database, the server-side logic in C#, and the interface the user sees.
 
-PS C:\Dev\Gokulakrishnan> dotnet run
+I'm looking for an entry-level .NET developer role.
 
-  Name        : Gokulakrishnan P
-  Role        : .NET Full Stack Developer
-  Education   : B.Tech IT, Muthayammal Engineering College (2022-2026)
-  Experience  : Web Development Intern, OdugaaTech (Jan - Apr 2026)
-  Location    : Tamil Nadu, India
-  Status      : Open to entry-level .NET developer roles
+<br>
 
-PS C:\Dev\Gokulakrishnan> _
+## 💼 Experience
+
+| | |
+|---|---|
+| **Web Development** | OdugaaTech |
+| **Duration** | Jan 2026 - Apr 2026 |
+| **Focus** | WRITE-WHAT-YOU-WORKED-ON (e.g. web pages, features, database work) |
+
+<br>
+
+## 🎓 Education
+
+| | |
+|---|---|
+| **B.Tech, Information Technology** | Muthayammal Engineering College |
+| **Duration** | 2022 - 2026 |
+
+<br>
+
+## 🛠️ Tech Stack
+
+### ⚙️ Backend
+<img src="https://skillicons.dev/icons?i=cs,dotnet,visualstudio" />
+
+`C#` `ASP.NET` `ADO.NET`
+
+### 🎨 Frontend
+<img src="https://skillicons.dev/icons?i=html,css,bootstrap,js,jquery" />
+
+`HTML` `CSS` `JavaScript` `jQuery` `AJAX` `Bootstrap`
+
+### 🗄️ Database
+<img src="https://img.shields.io/badge/SQL_Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white" />
+
+`SQL Server` `Stored Procedures` `Joins`
+
+### 🧰 Tools
+<img src="https://skillicons.dev/icons?i=git,github,vscode,visualstudio" />
+
+`Git` `GitHub` `VS Code` `Visual Studio`
+
+<br>
+
+## 🏗️ How I build
+
+```mermaid
+flowchart LR
+    A["Browser<br/>HTML · CSS · JS · jQuery"] -->|"AJAX / HTTP"| B["ASP.NET<br/>C# server code"]
+    B -->|"ADO.NET"| C[("SQL Server")]
+    C -->|"Data"| B
+    B -->|"Response"| A
 ```
 
----
-
-## 🛠️ Skills
-
-| Area | Technologies |
-|------|--------------|
-| **Backend** | C#, ASP.NET Web Forms, ADO.NET |
-| **Frontend** | HTML, CSS, JavaScript, jQuery, AJAX, Bootstrap |
-| **Database** | SQL Server |
-| **Tools** | Git, GitHub, Visual Studio, VS Code |
-
-<p>
-  <img src="https://skillicons.dev/icons?i=cs,dotnet,visualstudio,html,css,bootstrap,js,jquery,git,github,vscode" />
-</p>
-
----
+<br>
 
 ## 🚀 Projects
 
 <table>
   <tr>
     <td width="33%" valign="top">
-      <h4>🍲 <a href="https://github.com/Gokul27072/REPO-NAME">Food Recipe Finder</a></h4>
-      <p>Recipe discovery web app</p>
-      <sub><code>WRITE-STACK-HERE</code></sub>
+      <h3>🍲 Food Recipe Finder</h3>
+      <p>Recipe discovery web application.</p>
+      <p><code>WRITE-STACK-HERE</code></p>
+      <a href="https://github.com/Gokul27072/REPO-NAME">View code →</a>
     </td>
     <td width="33%" valign="top">
-      <h4>🌐 <a href="https://github.com/Gokul27072/REPO-NAME">CookSphere</a></h4>
-      <p>Recipe web application</p>
-      <sub><code>WRITE-STACK-HERE</code></sub>
+      <h3>🌐 CookSphere</h3>
+      <p>Recipe web application.</p>
+      <p><code>WRITE-STACK-HERE</code></p>
+      <a href="https://github.com/Gokul27072/REPO-NAME">View code →</a>
     </td>
     <td width="33%" valign="top">
-      <h4>🎮 <a href="https://github.com/Gokul27072/REPO-NAME">Tic Tac Toe</a></h4>
-      <p>Two-player browser game</p>
-      <sub><code>HTML · CSS · JavaScript</code></sub>
+      <h3>🎮 Tic Tac Toe</h3>
+      <p>Two-player browser game.</p>
+      <p><code>HTML · CSS · JavaScript</code></p>
+      <a href="https://github.com/Gokul27072/REPO-NAME">View code →</a>
     </td>
   </tr>
 </table>
 
----
+<br>
 
-## 📝 TODO
+## 🎯 Currently
 
-```csharp
-// TODO: learn ASP.NET Core and Web API properly
-// TODO: build more full stack projects with C# and SQL Server
-// TODO: get my first developer job
-// DONE: Web Development Internship at OdugaaTech
-```
+- Learning ASP.NET Core and Web API
+- Building more full stack projects with C# and SQL Server
+- Looking for my first full-time developer role
 
----
+<br>
 
-## 📈 Activity
+## 📈 GitHub
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Gokul27072&layout=compact&theme=github_dark&hide_border=true&bg_color=0d1117&title_color=A78BFA" />
-</p>
+<div align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Gokul27072&theme=react-dark&hide_border=true&bg_color=0d1117&color=A78BFA&line=512BD4&point=ffffff" width="100%" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Gokul27072&layout=compact&theme=github_dark&hide_border=true&bg_color=0d1117&title_color=A78BFA" />
 
----
+</div>
 
-## 📬 appsettings.json
+<br>
 
-```json
-{
-  "Contact": {
-    "LinkedIn": "linkedin.com/in/gokulakrishnan-p-0a9595269",
-    "GitHub": "github.com/Gokul27072",
-    "Email": "your-email@example.com"
-  }
-}
-```
+## 📬 Contact
 
-<p>
-  <a href="https://www.linkedin.com/in/gokulakrishnan-p-0a9595269"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-  <a href="mailto:your-email@example.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
-</p>
+<a href="https://www.linkedin.com/in/gokulakrishnan-p-0a9595269"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+<a href="https://github.com/Gokul27072"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" /></a>
+<a href="mailto:your-email@example.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:512BD4&height=90&section=footer" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:2d1b69,100:512BD4&height=70&section=footer" width="100%" />
