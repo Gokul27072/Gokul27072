@@ -1,82 +1,83 @@
-<h1 align="center">Hi 👋, I'm Gokulakrishnan P</h1>
-
-<h3 align="center">⚡ .NET Full Stack Developer</h3>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:512BD4,100:1e1e2e&height=200&section=header&text=Gokulakrishnan%20P&fontSize=44&fontColor=ffffff&fontAlignY=38&animation=fadeIn&desc=.NET%20Full%20Stack%20Developer&descSize=18&descAlignY=60" width="100%" />
 
 <p align="center">
-  <img src="https://img.shields.io/badge/C%23-Developer-512BD4?style=for-the-badge&logo=csharp&logoColor=white" />
-  <img src="https://img.shields.io/badge/ASP.NET-Web_Development-512BD4?style=for-the-badge&logo=dotnet&logoColor=white" />
-  <img src="https://img.shields.io/badge/SQL_Server-Database-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white" />
-</p>
-
----
-
-### 👨‍💻 About Me
-
-- 🎓 B.Tech Information Technology (2022 - 2026), Muthayammal Engineering College
-- 💼 Web Development Intern at OdugaaTech (Jan - Apr 2026)
-- 💻 Building full stack web applications with .NET
-- 📍 Tamil Nadu, India
-- 🎯 Looking for an entry-level .NET Developer role
-
----
-
-### 🛠️ Tech Stack
-
-**⚙️ Backend**
-
-<p>
-  <img src="https://skillicons.dev/icons?i=cs,dotnet,visualstudio" />
-</p>
-
-**🎨 Frontend**
-
-<p>
-  <img src="https://skillicons.dev/icons?i=html,css,bootstrap,js,jquery" />
-</p>
-
-**🗄️ Database**
-
-<p>
-  <img src="https://img.shields.io/badge/SQL_Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white" />
-</p>
-
-**🧰 Tools**
-
-<p>
-  <img src="https://skillicons.dev/icons?i=git,github,vscode,postman" />
-</p>
-
----
-
-### 🚀 Featured Projects
-
-| Project | Description |
-|---|---|
-| 🍲 [Food Recipe Finder](https://github.com/Gokul27072/REPO-NAME) | Recipe discovery web application |
-| 🌐 [CookSphere](https://github.com/Gokul27072/REPO-NAME) | Recipe web application |
-| 🎮 [Tic Tac Toe](https://github.com/Gokul27072/REPO-NAME) | Interactive browser game |
-
----
-
-### 📊 GitHub Overview
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Gokul27072&show_icons=true&theme=github_dark&hide_border=true" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Gokul27072&theme=github-dark-blue&hide_border=true" />
-</p>
-
----
-
-### 🤝 Connect With Me
-
-<p align="center">
-  <a href="https://www.linkedin.com/in/gokulakrishnan-p-0a9595269">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
-  </a>
-  <a href="https://github.com/Gokul27072">
-    <img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" />
+  <a href="https://git.io/typing-svg">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&pause=1200&color=512BD4&center=true&vCenter=true&width=520&lines=C%23+%7C+ASP.NET+%7C+SQL+Server;I+build+web+apps+end+to+end;Open+to+entry-level+.NET+roles" alt="Typing SVG" />
   </a>
 </p>
+
+---
+
+### 👨‍💻 About me
+
+```csharp
+public class Developer
+{
+    public string Name       { get; } = "Gokulakrishnan P";
+    public string Role       { get; } = ".NET Full Stack Developer";
+    public string Location   { get; } = "Tamil Nadu, India";
+    public string Education  { get; } = "B.Tech IT, Muthayammal Engineering College (2022-2026)";
+    public string Experience { get; } = "Web Development Intern, OdugaaTech (Jan-Apr 2026)";
+
+    public string[] Stack { get; } =
+    {
+        "C#", "ASP.NET", "ADO.NET", "SQL Server",
+        "HTML", "CSS", "JavaScript", "jQuery", "AJAX", "Bootstrap"
+    };
+
+    public string Status() => "Open to entry-level .NET developer roles";
+}
+```
+
+---
+
+### 🛠️ Tech stack
+
+<p>
+  <img src="https://skillicons.dev/icons?i=cs,dotnet,visualstudio,html,css,bootstrap,js,jquery,git,github,vscode,postman" />
+  <img src="https://img.shields.io/badge/SQL_Server-CC2927?style=flat-square&logo=microsoftsqlserver&logoColor=white" height="48" />
+</p>
+
+---
+
+### 🚀 Projects
+
+<table>
+  <tr>
+    <td width="33%" valign="top">
+      <h4>🍲 <a href="https://github.com/Gokul27072/REPO-NAME">Food Recipe Finder</a></h4>
+      <p>Recipe discovery web app.</p>
+      <sub>WRITE-STACK-HERE</sub>
+    </td>
+    <td width="33%" valign="top">
+      <h4>🌐 <a href="https://github.com/Gokul27072/REPO-NAME">CookSphere</a></h4>
+      <p>Recipe web application.</p>
+      <sub>WRITE-STACK-HERE</sub>
+    </td>
+    <td width="33%" valign="top">
+      <h4>🎮 <a href="https://github.com/Gokul27072/REPO-NAME">Tic Tac Toe</a></h4>
+      <p>Two-player browser game.</p>
+      <sub>HTML · CSS · JavaScript</sub>
+    </td>
+  </tr>
+</table>
+
+---
+
+### 📈 Contribution activity
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=Gokul27072&theme=react-dark&hide_border=true&bg_color=0d1117&color=512BD4&line=512BD4&point=ffffff" width="100%" />
+
+---
+
+<details>
+<summary><b>📬 Contact</b></summary>
+<br>
+
+- LinkedIn: [gokulakrishnan-p](https://www.linkedin.com/in/gokulakrishnan-p-0a9595269)
+- GitHub: [Gokul27072](https://github.com/Gokul27072)
+- Email: your-email@example.com
+
+</details>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1e1e2e,100:512BD4&height=100&section=footer" width="100%" />
